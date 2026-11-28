@@ -1,237 +1,548 @@
-<!-- HEADER -->
+<!-- ═══════════════════════════════════════ HEADER ═══════════════════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a0a0a,50:1a1a2e,100:16213e&height=250&section=header&text=Tanmay%20Kapoor&fontSize=60&fontColor=f97316&fontAlignY=40&desc=Full-Stack%20Dev%20%7C%20CS%20Data%20Science%20%7C%20Building%20What%20Matters&descAlignY=62&descColor=94a3b8&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1c1917,100:7c2d12&height=230&section=header&text=Tanmay%20Kapoor&fontSize=64&fontColor=f97316&fontAlignY=38&animation=fadeIn&desc=v4.0.0%20%E2%80%94%20the%20final-year%20release&descSize=18&descColor=d6d3d1&descAlignY=60" width="100%"/>
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2600&pause=900&color=F97316&center=true&vCenter=true&width=700&lines=I+ship+software+people+actually+use.;GateBuddy+%E2%86%92+200%2B+active+users+on+campus;Building+Agent+KitKat%3A+a+local-LLM+job+agent;Full-stack+%C3%97+Data+Science+%C3%97+GenAI;Graduating+May+2027+%C2%B7+Open+to+SDE+%2F+AI+roles)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F97316&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%7C+MERN+Stack+%F0%9F%9A%80;B.Tech+CS+(Data+Science)+%40+SRM+University;GateBuddy+%E2%80%94+Live+App+Used+on+Campus;Oracle+Certified+Data+Science+Professional;Open+to+SDE+%7C+Data+%7C+AI+Internships)](https://git.io/typing-svg)
+<a href="https://www.gatebuddy.me"><img src="https://img.shields.io/badge/GateBuddy-live-22c55e?style=flat-square&logo=vercel&logoColor=white"/></a>
+<a href="https://tanmayk.tech"><img src="https://img.shields.io/badge/portfolio-tanmayk.tech-f97316?style=flat-square"/></a>
+<a href="https://www.linkedin.com/in/tanmay-kapoor-4a9925286/"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+<a href="https://leetcode.com/u/eqjnf1ga3a/"><img src="https://img.shields.io/badge/LeetCode-100%2B-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
+<a href="mailto:tanmaykapoor003@gmail.com"><img src="https://img.shields.io/badge/email-say_hi-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-kapoor-4a9925286/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-f97316?style=for-the-badge&logo=vercel&logoColor=white)](https://tanmayk.tech)
-[![LeetCode](https://img.shields.io/badge/LeetCode_100%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/eqjnf1ga3a/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanmaykapoor003@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=tanmayk03&label=Profile+Views&color=f97316&style=flat-square)
+<sub><b>Jump to</b> · <a href="#-release-notes--v400">Release notes</a> · <a href="#-flagship-gatebuddy">GateBuddy</a> · <a href="#-now-building-agent-kitkat">Agent KitKat</a> · <a href="#-margsense--bengaluru-traffic-intelligence">MargSense</a> · <a href="#-experience">Experience</a> · <a href="#-toolbox">Toolbox</a> · <a href="#-how-i-work">How I work</a></sub>
 
 </div>
 
-<!-- ABOUT -->
-<table>
-<tr>
-<td valign="top" width="55%">
+<br/>
 
-### 🧑‍💻 Who am I?
+<!-- ═══════════════════════════════════════ WHOAMI ═══════════════════════════════════════ -->
 
-```js
-const tanmay = {
-  role      : ["Full-Stack Developer", "CS (Data Science) Student"],
-  uni       : "SRM University Delhi-NCR",
-  cgpa      : 8.53,
-  status    : "3rd Year → May 2027",
-  seeking   : "SDE | Data | AI Internship 🚀",
-  devStack  : ["React", "Node.js", "Express", "MongoDB"],
-  dsStack   : ["Python", "Oracle Cloud AI", "Azure AI", "Gen AI"],
-  highlight : "Built GateBuddy — used by real campus students",
-};
+<div align="center">
+
+```text
+████████╗ █████╗ ███╗   ██╗███╗   ███╗ █████╗ ██╗   ██╗
+╚══██╔══╝██╔══██╗████╗  ██║████╗ ████║██╔══██╗╚██╗ ██╔╝
+   ██║   ███████║██╔██╗ ██║██╔████╔██║███████║ ╚████╔╝ 
+   ██║   ██╔══██║██║╚██╗██║██║╚██╔╝██║██╔══██║  ╚██╔╝  
+   ██║   ██║  ██║██║ ╚████║██║ ╚═╝ ██║██║  ██║   ██║   
+   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝
+██╗  ██╗ █████╗ ██████╗  ██████╗  ██████╗ ██████╗ 
+██║ ██╔╝██╔══██╗██╔══██╗██╔═══██╗██╔═══██╗██╔══██╗
+█████╔╝ ███████║██████╔╝██║   ██║██║   ██║██████╔╝
+██╔═██╗ ██╔══██║██╔═══╝ ██║   ██║██║   ██║██╔══██╗
+██║  ██╗██║  ██║██║     ╚██████╔╝╚██████╔╝██║  ██║
+╚═╝  ╚═╝╚═╝  ╚═╝╚═╝      ╚═════╝  ╚═════╝ ╚═╝  ╚═╝
 ```
 
-- 🚪 Creator of **GateBuddy** — live app with real users on campus
-- 📊 **B.Tech CS (Data Science)** — bridging dev skills with data thinking
-- 🤖 **Oracle Certified Data Science Pro** + Azure AI + Generative AI certified
-- 🥇 **1st Place** — App Development Competition
-- 🎯 Coordinated **Hackstasy × Microsoft** — ₹20L prize pool, 200+ participants
-- ⚡ I build full-stack apps AND understand the data behind them.
+</div>
+
+```console
+$ whoami
+tanmay kapoor: a full-stack engineer who's into data and building AI agents
+
+$ cat status.yml
+degree      : B.Tech CSE (Data Science) · SRM University, Delhi-NCR
+year        : 4th / final  ·  Aug 2023 → May 2027
+cgpa        : 8.53 / 10
+role        : Community & Technology Lead @ GateBuddy (Apr 2026 → present)
+looking for : SDE · Backend · AI/ML Engineer: full-time roles & final-year internships
+location    : Delhi-NCR, India · open to relocation & remote
+
+$ cat focus.txt
+→ production-grade backends: REST, auth, rate limiting, testing, CI/CD
+→ AI agents that run locally and keep a human in the loop
+→ turning messy real-world data into something a frontend can act on
+```
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧭 In one paragraph
+I'm a final-year CS (Data Science) student who likes building software for **real users**, not demos. My flagship app, **GateBuddy**, started with a problem I saw in my own hostel. It now serves **200+ active users**, and I lead a **10-member team** that runs it. Alongside full-stack work I build with data and AI: traffic-prediction pipelines with FastAPI and scikit-learn, and an autonomous job-hunting agent that runs a local LLM.
 
 </td>
-<td valign="top" width="45%" align="center">
+<td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" width="100%" alt="coding gif"/>
+### ⚡ Quick facts
+- 🚪 **200+ active users · 30+ completed orders** on GateBuddy
+- 👥 Leading a **10-person** student team across frontend, backend and deployment
+- 🤖 Building agents with **Ollama + Qwen 2.5 + Playwright**
+- ☁️ Shipped a Dockerised **FastAPI** app to **Azure** through **GitHub Actions**
+- 🏅 **Oracle OCI Data Science Pro** · **MongoDB Associate Developer**
+- 🥇 **1st place**, App Dev Competition · **Flipkart GRiD-lock 2.0** Round 2
 
 </td>
 </tr>
 </table>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
 
-<!-- GATEBUDDY HERO SECTION -->
+<!-- ═══════════════════════════════════════ RELEASE NOTES ═══════════════════════════════════════ -->
+
+## 📦 Release notes — `v4.0.0`
+
+> What's new since the third-year build.
+
+```diff
++ added    GateBuddy: grew to 200+ active users and 30+ completed orders
++ added    Role: Community & Technology Lead @ GateBuddy (Apr 2026 → present)
++ added    Redis-based OTP rate limiting + an AI chatbot inside GateBuddy
++ added    Agent KitKat: autonomous job-hunting agent on a local LLM (in progress)
++ added    MargSense: Bengaluru traffic intelligence platform (FastAPI + ML + Azure)
++ added    MongoDB Associate Developer certification
++ added    Flipkart GRiD-lock 2.0: selected for Round 2
++ added    Testing & DevOps: Jest, Supertest, Docker, GitHub Actions CI/CD
+~ changed  Focus: "full-stack dev" → "full-stack + AI agents + production backends"
+~ changed  Status: 3rd year → final year, graduating May 2027
+```
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ JOURNEY ═══════════════════════════════════════ -->
+
+## 🌱 The journey so far
+
+```mermaid
+flowchart TB
+    subgraph Y1["2023 - 2024"]
+        direction LR
+        A1["Joined SRM - CSE Data Science"] --> A2["MERN fundamentals"] --> A3["1st place - App Dev competition"]
+    end
+    subgraph Y2["2025"]
+        direction LR
+        B1["Decrypton internship"] --> B2["Azure AI and GenAI certs"] --> B3["Oracle OCI Data Science Pro"]
+    end
+    subgraph Y3["2026"]
+        direction LR
+        C1["MargSense on Azure"] --> C2["GateBuddy Lead"] --> C3["200+ active users"] --> C4["Agent KitKat"]
+    end
+    subgraph Y4["2027"]
+        direction LR
+        D1["Graduate - May 2027"]
+    end
+    Y1 --> Y2 --> Y3 --> Y4
+```
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ GATEBUDDY ═══════════════════════════════════════ -->
+
+## 🚪 Flagship: GateBuddy
+
 <div align="center">
 
-## 🚪 Featured: GateBuddy
+```text
+    ________
+   /       /|
+  /_______/ |
+  |  200+ | |     ________
+  |       | |    /       /|
+  |       | |   /_______/ |     ________
+  |       | |   |  30+  | |    /       /|
+  |       | |   |       | |   /_______/ |
+  |       | |   |       | |   |   10  | |
+  |       | |   |       | |   |       | |
+  |       | |   |       | |   |       | |
+  |       | |   |       | |   |       | |
+  |_______|/    |_______|/    |_______|/
+    USERS         ORDERS         TEAM
+```
 
-> *The app I built. The app students actually use. Every day.*
-
-<img src="https://img.shields.io/badge/STATUS-LIVE%20%26%20ACTIVE-22c55e?style=for-the-badge&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/USERS-Campus%20Students-f97316?style=for-the-badge"/>
-&nbsp;
-<img src="https://img.shields.io/badge/STACK-MERN-3b82f6?style=for-the-badge"/>
+<a href="https://www.gatebuddy.me"><img src="https://img.shields.io/badge/▶_open_live_app-gatebuddy.me-f97316?style=for-the-badge"/></a>
+<img src="https://img.shields.io/badge/active_users-200%2B-22c55e?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/orders_completed-30%2B-3b82f6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/team-10_members-a855f7?style=for-the-badge"/>
 
 </div>
 
 <table>
 <tr>
-<td width="33%" align="center" valign="top">
-<b>❓ Problem</b><br/><br/>
-Hostel students struggle to get items from the campus gate — no easy way to coordinate pickups.
+<td width="33%" valign="top">
+
+#### ❓ The problem
+Hostel students had no reliable way to get parcels and deliveries from the campus gate. Coordinating happened in scattered group chats, and requests got lost.
+
 </td>
-<td width="33%" align="center" valign="top">
-<b>💡 Solution</b><br/><br/>
-A real-time platform where students post pickup requests and runners fulfill them instantly.
+<td width="33%" valign="top">
+
+#### 💡 The product
+A campus coordination platform. Students post pickup requests, and runners nearby accept and fulfil them. Every order is tracked from request to doorstep.
+
 </td>
-<td width="33%" align="center" valign="top">
-<b>🎯 Impact</b><br/><br/>
-✅ Used by hostel residents daily<br/>
-✅ Killed coordination chaos<br/>
-✅ Real orders. Real users.
+<td width="33%" valign="top">
+
+#### 📈 The outcome
+**200+ active users** and **30+ completed orders**, all real students and real deliveries. I own the product end to end and lead a 10-member team.
+
 </td>
 </tr>
 </table>
 
+### 🏗️ Architecture
+
+```mermaid
+flowchart LR
+    S(["Student"]) --> UI
+    R(["Runner"]) --> UI
+    subgraph FE["Frontend - React and Tailwind"]
+        UI["Request and order UI"]
+        BOT["AI chatbot"]
+    end
+    subgraph BE["Backend - Node.js and Express"]
+        AUTH["Auth and OTP"]
+        RL["Rate limiter"]
+        ORD["Order lifecycle engine"]
+        GEO["Geo-aware filtering"]
+    end
+    UI --> BOT
+    UI -- REST --> AUTH
+    UI -- REST --> ORD
+    AUTH --> RL
+    RL --> REDIS[("Redis - OTP counters")]
+    ORD --> GEO
+    ORD --> MONGO[("MongoDB - users, orders, analytics")]
+    AUTH --> MONGO
+```
+
+### 🔁 Order lifecycle
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Posted
+    Posted --> Accepted: runner accepts
+    Posted --> Cancelled: student cancels
+    Accepted --> PickedUp: collected at gate
+    PickedUp --> Delivered: handed over
+    Delivered --> [*]
+    Cancelled --> [*]
+```
+
+<details>
+<summary><b>🔧 Engineering decisions (click to expand)</b></summary>
+<br/>
+
+| Area | What I built | Why it matters |
+|---|---|---|
+| **Auth** | OTP-based authentication with session handling | Students sign in with no password friction, which matters for a campus tool |
+| **Rate limiting** | Redis counters with TTLs on OTP requests | Stops OTP spam and abuse, and keeps SMS/email costs from blowing up |
+| **Order engine** | Explicit state transitions on every order | No half-finished or duplicate deliveries, and every order has a clear owner |
+| **Geo-aware filtering** | Runners only see requests they can realistically fulfil | Faster acceptance, and requests don't go stale |
+| **AI chatbot** | In-app assistant for common user questions | Takes support load off the team as the user base grows |
+| **Analytics** | Engagement data stored in MongoDB | Product decisions come from real usage, not guesses |
+
+</details>
+
+<details>
+<summary><b>👥 Leading the team (click to expand)</b></summary>
+<br/>
+
+As **Community & Technology Lead** (Apr 2026 → present), I:
+
+- Turned campus operations problems into product requirements and workflows
+- Run a **10-member student team** split across frontend, backend and deployment
+- Own the whole lifecycle: requirements → implementation → deployment → debugging → improving how it runs
+- Handle community and adoption on campus: the "users" are my batchmates, so the feedback loop is very short
+
+</details>
+
+`React.js` `Node.js` `Express.js` `MongoDB` `Redis` `Tailwind CSS` `REST APIs` `Vercel`
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ AGENT KITKAT ═══════════════════════════════════════ -->
+
+## 🤖 Now building: Agent KitKat
+
+<img src="https://img.shields.io/badge/status-in_development-eab308?style=flat-square"/> <img src="https://img.shields.io/badge/LLM-runs_100%25_locally-22c55e?style=flat-square"/> <img src="https://img.shields.io/badge/human--in--the--loop-required-3b82f6?style=flat-square"/>
+
+> An autonomous AI agent for job hunting. It finds openings, reads them, checks whether I'm eligible, matches them against my resume and builds a shortlist. **Nothing gets submitted without my approval.**
+
+```mermaid
+flowchart LR
+    A["Discover jobs - Playwright"] --> B["Extract title, skills, eligibility"]
+    B --> C{"Qwen 2.5 via Ollama"}
+    C -- eligibility --> D["Filter"]
+    C -- resume match --> E["Rank"]
+    D --> F["Shortlist"]
+    E --> F
+    F --> G{"Human approval"}
+    G -- approve --> H["Apply"]
+    G -- reject --> I["Skip"]
+```
+
+**Design choices**
+- **Local-first LLM:** Qwen 2.5 (1.5B) runs on Ollama, so there are no API costs and my resume data never leaves my machine
+- **Small model, tight prompts:** structured extraction and scoring rather than open-ended generation, so a 1.5B model is enough for the job
+- **Playwright for the messy web:** handles dynamic pages, pagination and inconsistent listing formats
+- **Human-approved actions:** the agent recommends and I decide, which keeps it safe, auditable and honest
+
+`Python` `Ollama` `Qwen 2.5` `Playwright` `LLM agents` `Browser automation`
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ MARGSENSE ═══════════════════════════════════════ -->
+
+## 🚦 MargSense — Bengaluru Traffic Intelligence
+
+> A full-stack traffic monitoring platform. It turns raw Bengaluru traffic datasets into **hotspot and violation insights** and serves predictions to an interactive dashboard.
+
+```mermaid
+flowchart LR
+    DS[("Traffic datasets")] --> P["Python preprocessing"]
+    P --> M["Scikit-learn models"]
+    M --> API["FastAPI endpoints"]
+    API --> FE["React dashboard"]
+    GH["GitHub push"] --> GA["GitHub Actions"]
+    GA --> DK["Docker image"]
+    DK --> AZ["Microsoft Azure"]
+    API -.-> DK
+```
+
+- **Data → API:** Python services process the traffic datasets and FastAPI serves prediction results through REST endpoints
+- **ML:** scikit-learn models surface traffic hotspots and violation patterns
+- **Frontend:** a React.js + Tailwind dashboard that uses the prediction API
+- **DevOps:** containerised with Docker, deployed on Microsoft Azure, with build and deploy automated through GitHub Actions CI/CD
+
+`React.js` `Tailwind CSS` `Python` `FastAPI` `Scikit-learn` `Docker` `Azure` `GitHub Actions`
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ MORE PROJECTS ═══════════════════════════════════════ -->
+
+## 🧪 More from the lab
+
 <table>
-<tr><td><b>🧠 Backend</b></td><td>Order lifecycle engine, session-based auth, geo-aware filtering (Node.js + Express)</td></tr>
-<tr><td><b>🎨 Frontend</b></td><td>Optimized React UI with seamless state management and fast API integration</td></tr>
-<tr><td><b>🗄️ Database</b></td><td>Scalable MongoDB schema with engagement analytics to track adoption</td></tr>
-<tr><td><b>🚀 Deploy</b></td><td>Live on Vercel — zero downtime, always on</td></tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛵 Hyperlocal Delivery App
+A full-stack commerce platform covering **catalog → cart → checkout → order tracking**.
+
+- REST services for auth, inventory queries, cart operations and order processing
+- Redux-managed state across a responsive React + Tailwind UI
+- Product recommendations served from the backend
+
+<sub>`React` `Redux` `Node` `Express` `MongoDB` `Tailwind`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 📲 Scan & Pay
+A QR-based contactless payment system.
+
+- Real-time QR validation and transaction orchestration
+- REST APIs for identity verification and payment workflows
+- An embedded fraud-detection layer
+
+<sub>`React` `Node` `Express` `MongoDB`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🗂️ KanBan.AI
+A kanban board run by an LLM.
+
+- AI-driven task classification and priority assignment
+- Context-aware routing and automatic status changes
+- Drag-and-drop board with live progress view
+
+<sub>`React` `Node` `AI APIs` `Supabase`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🧭 What ties them together
+Every project here follows the same loop:
+
+**real problem → clean API → usable UI → deployed**
+
+I care less about the stack and more about whether someone can open a link and use the thing.
+
+</td>
+</tr>
 </table>
 
-> 💡 **This isn't a demo project.** GateBuddy is deployed, discoverable, and used by real students solving a real problem. That's the part I'm most proud of.
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
 
-**Stack:** `React` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `Vercel`
-
-<div align="center">
-
-[![GateBuddy Live](https://img.shields.io/badge/🌐_View_Live-GateBuddy-f97316?style=for-the-badge)](https://www.gatebuddy.me)
-[![GitHub](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/tanmayk03)
-
-</div>
-
----
-
-## 🚀 Other Projects
-
-<details>
-<summary><b>📲 Scan & Pay — QR-Based Payment System</b> &nbsp; <img src="https://img.shields.io/badge/LIVE-22c55e?style=flat-square"/></summary>
-<br/>
-
-> Contactless QR payments with real-time validation and an embedded fraud detection layer.
-
-- RESTful APIs for transaction orchestration, identity verification & payment workflow automation  
-- End-to-end with React.js + MongoDB — fluid UI with structured data persistence
-
-**Stack:** `React` `Node.js` `Express` `MongoDB`
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>🛵 Hyperlocal Delivery App — Full-Stack Commerce Platform</b> &nbsp; <img src="https://img.shields.io/badge/LIVE-22c55e?style=flat-square"/></summary>
-<br/>
-
-> End-to-end delivery platform — product catalog, cart, checkout, live order tracking.
-
-- Credential-based access control, inventory queries, high-throughput order processing  
-- AI-powered product recommendations + live shipment status updates
-
-**Stack:** `React` `Node.js` `Express` `MongoDB` `Redux` `Tailwind CSS` `Vite`
-
-
-</details>
-
-<br/>
-
-<details>
-<summary><b>🗂️ KanBan.AI — Intelligent Task Automation</b> &nbsp; <img src="https://img.shields.io/badge/LIVE-22c55e?style=flat-square"/></summary>
-<br/>
-
-> Kanban board powered by LLMs — autonomous task classification, priority assignment & workflow execution.
-
-- Context-aware task routing, dynamic status transitions via AI APIs  
-- Drag-and-drop board with real-time progress visualization
-
-**Stack:** `JavaScript` `React` `Node.js` `AI APIs` `Supabase`
-
-</details>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-| Layer | Tech |
-|-------|------|
-| **Languages** | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![REST](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-| **Database** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
-| **Data & AI** | ![Oracle](https://img.shields.io/badge/Oracle_Cloud_AI-F80000?style=flat-square&logo=oracle&logoColor=white) ![Azure](https://img.shields.io/badge/Azure_AI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) ![GenAI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square&logo=openai&logoColor=white) ![SAP](https://img.shields.io/badge/SAP_S%2F4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white) |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
-
-</div>
-
----
+<!-- ═══════════════════════════════════════ EXPERIENCE ═══════════════════════════════════════ -->
 
 ## 💼 Experience
 
-### Decrypton &nbsp;·&nbsp; Application Development Intern &nbsp;·&nbsp; `May – Aug 2025` &nbsp;·&nbsp; Remote
+<table>
+<tr>
+<td width="120" align="center" valign="top"><br/>🚪<br/><sub><b>Apr 2026<br/>→ Present</b></sub></td>
+<td valign="top">
 
-- **APIs** — Built 4+ core RESTful modules (users, products, carts, orders) with Node.js & Express using modular design
-- **Frontend** — React + Tailwind + Redux UI that reduced state complexity significantly across the app
-- **Database** — MongoDB schema design for scalable storage; Axios/Fetch integration for clean frontend-backend comms
+### Community & Technology Lead · GateBuddy
+<sub>Remote · <a href="https://www.gatebuddy.me">gatebuddy.me</a></sub>
 
----
+- Spotted campus coordination problems and built a platform that now serves **200+ active users**
+- Designed and developed it on the MERN stack: **authentication, REST APIs, order lifecycle management and geo-aware filtering**
+- Own the product end to end, from requirements to deployment and operations, while **coordinating a 10-member team**
 
-## 🎓 Certifications
+</td>
+</tr>
+<tr>
+<td width="120" align="center" valign="top"><br/>🏢<br/><sub><b>May 2025<br/>→ Aug 2025</b></sub></td>
+<td valign="top">
 
-```
-📜  Oracle Cloud Infrastructure 2025 — Data Science Professional    [Oracle]          Oct 2025
-📜  Microsoft Azure AI Essentials Professional Certificate          [Microsoft]       Jul 2025
-📜  Career Essentials in Generative AI                              [Microsoft]       Jul 2025
-📜  Generative AI for Web Developers (AI-Powered Pair Programming)  [LinkedIn]        Aug 2025
-📜  Introduction to ERP — SAP S/4HANA                              [SAP Alliances]   Nov 2025
-📜  Application Development Internship (MERN Stack)                 [Decrypton]       2025
-```
+### Application Development Intern · Decrypton
+<sub>Remote</sub>
 
----
+- Built and integrated **RESTful APIs across 4+ core modules** (users, products, carts, orders) with Node.js and Express.js
+- Developed responsive interfaces with **React.js, Tailwind CSS, Vite and Redux**
+- Designed **MongoDB schemas** for clean frontend-backend data integration
 
-## 🏆 Wins & Leadership
+</td>
+</tr>
+</table>
 
-```
-🥇  1st Place           App Development Competition
-🎯  Hackstasy × MS      200+ participants · 10+ sponsors · ₹20L prize pool (Coordinator)
-📸  CSI SRMIST          Photography & Video Editing Co-Lead
-⚔️  LeetCode            100+ problems — Arrays · Trees · Graphs · DP · Bit Manipulation
-```
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
 
----
+<!-- ═══════════════════════════════════════ TOOLBOX ═══════════════════════════════════════ -->
 
-## 📊 GitHub Stats
+## 🧰 Toolbox
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tanmayk03&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=f97316&text_color=94a3b8" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tanmayk03&theme=tokyonight&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=f97316&sideLabels=94a3b8&dates=94a3b8" width="48%"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanmayk03&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=f97316&line=ea580c&point=f97316" width="97%"/>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,js,python,cpp,mysql&perline=10"/>
+
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,redux,vite,tailwind,html,css&perline=10"/>
+
+**Backend & APIs**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,redis,postman&perline=10"/>
+
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,supabase&perline=10"/>
+
+**Cloud, DevOps & Testing**<br/>
+<img src="https://skillicons.dev/icons?i=azure,docker,githubactions,git,github,jest,vercel&perline=10"/>
+
+**AI / ML & Automation**<br/>
+<img src="https://skillicons.dev/icons?i=sklearn&perline=10"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qwen_2.5-615CED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 
 </div>
 
----
+<details>
+<summary><b>📋 Full skills matrix</b></summary>
+<br/>
+
+| Domain | Skills |
+|---|---|
+| **Programming** | Java · JavaScript · Python · C++ · SQL |
+| **Frontend** | React.js · Redux · Vite · Tailwind CSS · HTML · CSS |
+| **Backend** | Node.js · Express.js · FastAPI · REST APIs · Redis · JWT · CORS |
+| **Databases** | MongoDB · MySQL · Firebase Firestore · Supabase |
+| **AI & Automation** | Ollama · Qwen 2.5 · Playwright · Scikit-learn · LLM agents |
+| **Testing** | Jest · Supertest · Postman · API testing · Debugging |
+| **Cloud & DevOps** | Microsoft Azure · Docker · GitHub Actions · CI/CD · Git |
+| **Core CS** | DSA · OOP · DBMS · Operating Systems · Computer Networks · SDLC |
+
+</details>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ HOW I WORK ═══════════════════════════════════════ -->
+
+## 🧠 How I work
+
+```js
+const principles = {
+  startWithUsers   : "GateBuddy began with a problem I lived through, not a tutorial.",
+  shipEarly        : "A deployed MVP teaches more than a perfect local build.",
+  guardTheBackend  : "Rate limits, auth and state machines before features.",
+  keepHumansInLoop : "Agents suggest; people approve.",
+  automateTheBoring: "If I deploy it twice by hand, it gets a CI pipeline.",
+  testWhatMatters  : "Jest + Supertest on the endpoints users depend on.",
+};
+```
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ CREDENTIALS ═══════════════════════════════════════ -->
+
+## 📜 Certifications
+
+| | Certification | Issuer | Date |
+|:-:|---|---|---|
+| 🟥 | **OCI 2025 Data Science Professional** | Oracle | Oct 2025 |
+| 🟩 | **MongoDB Associate Developer** | MongoDB | — |
+| 🟦 | Azure AI Essentials Professional Certificate | Microsoft | Jul 2025 |
+| 🟦 | Career Essentials in Generative AI | Microsoft | Jul 2025 |
+| 🟨 | Generative AI for Web Developers | LinkedIn | Aug 2025 |
+| 🔷 | Introduction to ERP — SAP S/4HANA | SAP Alliances | Nov 2025 |
+
+## 🏆 Wins & Leadership
+
+```text
+🥇  1st Place ............ App Development Competition
+🚀  Flipkart GRiD-lock 2.0 Selected for Round 2
+🚪  GateBuddy ............ Community & Technology Lead · 10-member team
+🎯  Hackstasy × Microsoft  Coordinator · 200+ participants · 10+ sponsors · ₹20L prize pool
+📸  CSI SRMIST ........... Photography & Video Editing Co-Lead
+⚔️  LeetCode ............. 100+ problems · Arrays · Trees · Graphs · DP · Bit Manipulation
+```
+
+## 🎓 Education
+
+| Institution | Program | Score | Years |
+|---|---|---|---|
+| **SRM University, Delhi-NCR** | B.Tech CSE (Data Science) | CGPA **8.53 / 10** | 2023 – 2027 |
+| **SKD Academy, Lucknow** | ISC (Class XII) | **79.5%** | 2021 – 2023 |
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ STATS ═══════════════════════════════════════ -->
+
+## 📈 Activity
 
 <div align="center">
 
-**📬 Open to SDE Internship Opportunities**
+<img src="https://github-profile-trophy.vercel.app/?username=tanmayk03&theme=onestar&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tanmay-kapoor-4a9925286/)
-[![Portfolio](https://img.shields.io/badge/See_My_Work-Portfolio-f97316?style=for-the-badge&logo=vercel&logoColor=white)](https://tanmayk.in)
-[![Email](https://img.shields.io/badge/Drop_a_Mail-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanmaykapoor003@gmail.com)
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0a0a0a&height=120&section=footer" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=tanmayk03&show_icons=true&hide_border=true&bg_color=0d1117&title_color=f97316&icon_color=f97316&text_color=a8a29e&rank_icon=github" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanmayk03&layout=compact&hide_border=true&bg_color=0d1117&title_color=f97316&text_color=a8a29e" height="165"/>
 
-*"First, solve the problem. Then, write the code." — John Johnson*
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tanmayk03&hide_border=true&area=true&bg_color=0d1117&color=a8a29e&line=f97316&point=fdba74" width="97%"/>
+
+</div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:f97316,50:7c2d12,100:0d1117&height=3&section=header" width="100%"/></div>
+
+<!-- ═══════════════════════════════════════ FOOTER ═══════════════════════════════════════ -->
+<div align="center">
+
+```console
+$ git log --oneline -1
+a4f0c27 (HEAD -> career) final year: ready for a team that ships to real users
+
+$ git push origin career
+→ hiring for SDE, backend or AI engineering? Let's talk.
+```
+
+<a href="mailto:tanmaykapoor003@gmail.com"><img src="https://img.shields.io/badge/✉️_tanmaykapoor003@gmail.com-1c1917?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/tanmay-kapoor-4a9925286/"><img src="https://img.shields.io/badge/LinkedIn-Tanmay_Kapoor-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://tanmayk.tech"><img src="https://img.shields.io/badge/Portfolio-tanmayk.tech-f97316?style=for-the-badge"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=tanmayk03&label=visitors&color=f97316&style=flat-square"/>
+
+<sub>Built with Markdown, Mermaid, ASCII and too much chai ☕</sub>
 
 </div>
